@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Future Careers Of ICT</title>
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8ff;
+      color: #172033;
+    }
+
+#salary {
+  padding: 125px 7% 80px;
+  text-align: center;
+  background: #eef5ff;
+}
+
+#salary h1 {
+  font-size: 45px;
+  color: #102a56;
+  margin-bottom: 15px;
+}
+
+.salary-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.salary-card {
+  width: 280px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.salary-card:hover {
+  transform: translateY(-8px);
+}
+
+.salary-rank {
+  display: inline-block;
+
+  padding: 7px 15px;
+  margin-bottom: 15px;
+
+  background: #1769e0;
+  color: white;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+}
+
+.salary-card h2 {
+  color: #1769e0;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.salary-card p {
+  color: #172033;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+    header {
+  width: 100%;
+  height: 75px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 35px;
+  gap: 35px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.logo span {
+  color: #1769e0;
+  font-size: 18px;
+  font-weight: bold;
+}
+  
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+nav button {
+  border: none;
+  background: none;
+  color: #172033;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  color: #1769e0;
+}
+
+nav button.active {
+  color: #1769e0;
+}
+  
+
+    .page {
+      display: none;
+      min-height: 100vh;
+      padding-top: 75px;
+      animation: pageIn 0.5s ease;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    @keyframes pageIn {
+
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+    }
+
+ #home {
+  min-height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 75px 20px 40px;
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.65),
+      rgba(0, 0, 20, 0.65)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1786974439332/1000021256.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+    #home.active {
+      display: flex;
+    }
+
+    .home-content {
+      max-width: 850px;
+    }
+
+
+    .subtitle {
+      color: #1769e0;
+      font-size: 20px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+    }
+
+    .home-content h1 {
+      font-size: 60px;
+      line-height: 1.1;
+      color: white;
+      margin-bottom: 25px;
+    }
+
+    .home-content h1 span {
+      color: #1769e0;
+    }
+
+
+    .description {
+      max-width: 700px;
+      margin: auto;
+      color: White;
+      font-size: 20px;
+      line-height: 1.7;
+      margin-bottom: 35px;
+    }
+
+    .explore-btn {
+      display: inline-block;
+      padding: 15px 32px;
+      background: #1769e0;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .explore-btn:hover {
+      background: #0d4fae;
+      transform: translateY(-3px);
+    }
+
+    #about {
+      padding: 130px 8% 80px;
+      text-align: center;
+      background: white;
+    }
+
+    .about-container {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    #about h1 {
+      font-size: 45px;
+      color: #102a56;
+      margin-bottom: 25px;
+    }
+
+    #about h1 span {
+      color: #1769e0;
+    }
+
+    #about p {
+      color: #white;
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    #careers {
+      padding: 125px 7% 80px;
+      text-align: center;
+      background: #eef5ff;
+    }
+
+    #careers h1 {
+      font-size: 45px;
+      color: #102a56;
+      margin-bottom: 15px;
+    }
+
+    .career-intro {
+      color: black;
+      font-size: 18px;
+      margin-bottom: 45px;
+    }
+
+    .career-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .career-card {
+      width: 280px;
+      background: white;
+      padding: 30px 25px;
+      border-radius: 18px;
+      box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .career-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .career-icon {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    .career-card h2 {
+      color: #1769e0;
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .career-card p {
+      color: black;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 700px) {
+
+      header {
+        padding: 0 18px;
+      }
+      
+      .logo span {
+        font-size: 14px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav button {
+        font-size: 20px;
+      }
+
+      .home-content h1 {
+        font-size: 42px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+        letter-spacing: 2px;
+      }
+
+      .description {
+        font-size: 16px;
+      }
+
+      #about h1,
+      #careers h1 {
+        font-size: 34px;
+      }
+
+      .career-card {
+        width: 100%;
+
+        max-width: 320px;
+      }
+      
+      .career-salary {
+  color: #1769e0;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- CHANGE logo.png TO YOUR LOGO -->
+      <img src="https://uploads.onecompiler.io/44x9yvqk2/1786976381861/1000021261.jpg" alt="ICT Logo">
+    </div>
+
+    <nav>
+      <button
+        id="homeBtn"
+        class="active"
+        onclick="showPage('home')">
+        Home
+      </button>
+
+      <button
+        id="aboutBtn"
+        onclick="showPage('about')">
+        About
+      </button>
+
+      <button
+        id="careersBtn"
+        onclick="showPage('careers')">
+        Careers
+      </button>
+      
+      <button
+       id="salaryBtn"
+       onclick="showPage('salary')">
+       Salary
+      </button>
+    </nav>
+  </header>
+
+  <section id="home" class="page active">
+    <div class="home-content">
+      <p class="subtitle">
+        INFORMATION & COMMUNICATION TECHNOLOGY
+      </p>
+
+      <h1>
+        Future Careers
+        <span>Of ICT</span>
+      </h1>
+
+      <p class="description">
+        Discover exciting career opportunities in
+        Information and Communication Technology
+        and explore the future of the digital world.
+      </p>
+
+      <button
+        class="explore-btn"
+        onclick="showPage('careers')">
+        Explore Careers
+      </button>
+    </div>
+  </section>
+
+ 
+  <section id="about" class="page">
+    <div class="about-container">
+      <h1>
+        About <span>The Website</span>
+      </h1>
+
+      <p>
+        Welcome to Future Career Of ICT.
+
+        This website is designed to introduce students
+        to different career opportunities in the field
+        of Information and Communication Technology.
+      </p>
+
+      <p>
+        ICT is an important part of the modern world.
+        Technology is used in education, business,
+        communication, entertainment, healthcare,
+        and many other industries.
+      </p>
+
+      <p>
+        Through this website, you can discover different
+        ICT careers and learn about the skills and
+        responsibilities associated with them.
+      </p>
+    </div>
+  </section>
+
+<section id="careers" class="page">
+
+  <h1>
+    ICT POSSIBLE
+    JOBS/CAREERS
+  </h1>
+
+  <p class="career-intro">
+    Explore some of the exciting careers
+    available in ICT.
+  </p>
+
+
+  <div class="career-container">
+
+    <div class="career-card">
+      <div class="career-icon">
+        💻
+      </div>
+
+      <h2>
+        Web Developer
+      </h2>
+      <p>
+        Creates and maintains websites
+        and web applications using
+        programming and web technologies.
+      </p>
+
+      <a
+        href="https://developer.mozilla.org/"
+        target="_blank"
+        class="career-link">
+
+         MDN Web Docs 
+
+      </a>
+    </div>
+
+    <div class="career-card">
+      <div class="career-icon">
+        🎨
+      </div>
+      <h2>
+        UI/UX Designer
+      </h2>
+
+      <p>
+        Designs digital interfaces and
+        focuses on creating useful and
+        enjoyable experiences for users.
+      </p>
+
+      <a
+        href="https://www.figma.com/"
+        target="_blank"
+        class="career-link">
+
+        Figma 
+      </a>
+    </div>
+
+
+    <div class="career-card">
+      <div class="career-icon">
+        🔐
+      </div>
+
+      <h2>
+        Cybersecurity Specialist
+      </h2>
+
+      <p>
+        Helps protect computer systems,
+        networks, and information from
+        digital security threats.
+      </p>
+
+      <a
+        href="https://www.cisa.gov/"
+        target="_blank"
+        class="career-link">
+        
+          CISA 
+
+      </a>
+    </div>
+
+    <div class="career-card">
+      <div class="career-icon">
+        📊
+      </div>
+
+      <h2>
+        Data Analyst
+      </h2>
+
+      <p>
+        Examines and interprets data to
+        help organizations understand
+        information and make decisions.
+      </p>
+
+      <a
+        href="https://www.kaggle.com/"
+        target="_blank"
+        class="career-link">
+
+                Kaggle 
+
+      </a>
+    </div>
+    
+    <div class="career-card">
+      <div class="career-icon">
+        📱
+      </div>
+      <h2>
+        Mobile App Developer
+      </h2>
+
+      <p>
+        Creates applications for
+        smartphones, tablets, and
+        other mobile devices.
+      </p>
+
+      <a
+        href="https://developer.android.com/"
+        target="_blank"
+        class="career-link">
+
+         Android Developers
+
+      </a>
+    </div>
+
+    <div class="career-card">
+      <div class="career-icon">
+        ☁️
+      </div>
+
+      <h2>
+        Cloud Engineer
+      </h2>
+
+      <p>
+        Works with cloud-based systems,
+        services, and digital infrastructure.
+      </p>
+
+      <a
+        href="https://aws.amazon.com/"
+        target="_blank"
+        class="career-link">
+
+         AWS 
+
+      </a>
+    </div>
+
+    <div class="career-card">
+
+      <div class="career-icon">
+        🎮
+      </div>
+
+      <h2>
+        Game Developer
+      </h2>
+
+      <p>
+        Creates and develops video games by using
+        programming, game engines, graphics, and
+        other technologies.
+      </p>
+
+      <a
+        href="https://unity.com/"
+        target="_blank"
+        class="career-link">
+
+         Unity
+
+      </a>
+    </div>
+    <div class="career-card">
+
+      <div class="career-icon">
+        👨‍💻
+      </div>
+
+      <h2>
+        Computer Programmer
+      </h2>
+
+      <p>
+        Writes, tests, and maintains computer programs
+        using programming languages to create software
+        and solve problems.
+      </p>
+
+      <a
+        href="https://www.python.org/"
+        target="_blank"
+        class="career-link">
+
+        Python
+
+      </a>
+
+    </div>
+  </section>
+    
+<section id="salary" class="page">
+
+  <h1>
+    ICT CAREER SALARIES
+  </h1>
+
+  <p class="career-intro">
+    Explore the estimated monthly salaries
+    of different ICT careers in the Philippines.
+  </p>
+
+  <div class="salary-container">
+
+    <div class="salary-card">
+      <span class="salary-rank">#1</span>
+      <h2>Cloud Engineer</h2>
+      <p>₱40,000 – ₱150,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#2</span>
+      <h2>Cybersecurity Specialist</h2>
+      <p>₱30,000 – ₱120,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#3</span>
+      <h2>Mobile App Developer</h2>
+      <p>₱35,000 – ₱100,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#4</span>
+      <h2>UI/UX Designer</h2>
+      <p>₱20,000 – ₱100,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#5</span>
+      <h2>Data Analyst</h2>
+      <p>₱25,000 – ₱100,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#6</span>
+      <h2>Web Developer</h2>
+      <p>₱28,000 – ₱100,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#7</span>
+      <h2>Game Developer</h2>
+      <p>₱20,000 – ₱80,000+ / month</p>
+    </div>
+
+    <div class="salary-card">
+      <span class="salary-rank">#8</span>
+      <h2>Computer Programmer</h2>
+      <p>₱25,000 – ₱70,000+ / month</p>
+    </div>
+  </div>
+</section>
+    
+  <script>
+
+    function showPage(pageName) {
+
+      const pages =
+        document.querySelectorAll(".page");
+
+      pages.forEach(function(page) {
+        page.classList.remove("active");
+      });
+
+      document
+        .getElementById(pageName)
+        .classList.add("active");
+
+      document
+        .querySelectorAll("nav button")
+        .forEach(function(button) {
+
+          button.classList.remove("active");
+
+        });
+
+      document
+        .getElementById(pageName + "Btn")
+        .classList.add("active");
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    }
+
+  </script>
+</body>
+</html>
